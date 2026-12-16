@@ -1,5 +1,11 @@
 # GeoFormer for Homography Estimation
 
+## How can we estimate homographies from image pairs without ground-truth transformations?
+
+GeoFormer uses a geometrized transformer for self-supervised homography estimation. The method studies how geometric information helps a model establish correspondences between two views and estimate a projective transformation.
+
+The repository provides single-pair inference and evaluation scripts for FIRE and ISC. Record the image resolution and the evaluation protocol when reporting alignment accuracy.
+
 [//]: # ([![PWC]&#40;https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/semi-supervised-keypoint-detector-and/image-registration-on-fire&#41;]&#40;https://paperswithcode.com/sota/image-registration-on-fire?p=semi-supervised-keypoint-detector-and&#41;)
 
 This is the official source code of our ICCV2023 paper: [Geometrized Transformer for Self-Supervised Homography Estimation](https://openaccess.thecvf.com/content/ICCV2023/html/Liu_Geometrized_Transformer_for_Self-Supervised_Homography_Estimation_ICCV_2023_paper.html).
@@ -131,12 +137,14 @@ python eval_ISC.py
 If you just want to input one pair and obtain the matching results, you can just run the infer code [inference.py](inference.py).
 ## Citations
 If you find this repository useful, please consider citing:
-```
-@inproceedings{liu2022SuperRetina,
-  title={Geometrized Transformer for Self-Supervised Homography Estimation},
-  author={Jiazhen Liu and Xirong Li},
-  booktitle={ICCV},
-  year={2023}
+```bibtex
+@inproceedings{liu2023GeoFormer,
+  title = {Geometrized Transformer for Self-Supervised Homography Estimation},
+  author = {Jiazhen Liu and Xirong Li},
+  year = {2023},
+  booktitle = {ICCV},
+  pages = {9522--9531},
+  url = {https://openaccess.thecvf.com/content/ICCV2023/html/Liu_Geometrized_Transformer_for_Self-Supervised_Homography_Estimation_ICCV_2023_paper.html}
 }
 ```
 
